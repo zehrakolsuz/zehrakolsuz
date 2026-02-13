@@ -7,7 +7,7 @@
 
 </p>
 
-## 🛡️ Offensive & Research Stack:
+## 🛡️:
 ![Pentesting](https://img.shields.io/badge/Internal_Network_Pentesting-000000?style=for-the-badge&logo=kali-linux&logoColor=white) ![Mobile RE](https://img.shields.io/badge/Mobile_Reverse_Engineering-FFCA28?style=for-the-badge&logo=android&logoColor=black)
 <br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Frida](https://img.shields.io/badge/Frida-FFFFFF?style=for-the-badge&logo=frida&logoColor=black) ![JADX](https://img.shields.io/badge/JADX-6DB33F?style=for-the-badge&logo=white)
@@ -18,11 +18,11 @@
 
 ---
 
-## 👩🏼‍💻 About Me:
-🔹 **Security Researcher & Pentester** specializing in **Internal Network Pentesting**.  
-🔹 Currently diving deep into **Mobile Reverse Engineering** with a focus on Android applications.  
-🔹 Working with tools like **Frida** and **JADX**, and strengthening my **Java** skills for advanced analysis.  
-🔹 **CTF Enthusiast** playing as **"nurk"** in **RAZE UNIT**.  
-🔹 Managing a 3.77 GPA background in Cyber Security with a continuous learning mindset in MIS.
+## 👩🏼‍💻:
+- **Security Researcher & Pentester** specializing in **Internal Network Pentesting**.  
+- Currently diving deep into **Mobile Reverse Engineering** with a focus on Android applications.  
+- Working with tools like **Frida** and **JADX**, and strengthening my **Java** skills for advanced analysis.  
+- **CTF Enthusiast** playing as **"nurk"** in **RAZE UNIT**.  
+- Managing a 3.77 GPA background in Cyber Security with a continuous learning mindset in MIS.
 
 ---
